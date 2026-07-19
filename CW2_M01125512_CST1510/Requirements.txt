@@ -1,0 +1,6 @@
+streamlit
+pandas
+groq
+streamlit-cookies-controller
+plotly
+bcrypt
